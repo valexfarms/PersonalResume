@@ -4,6 +4,7 @@ import About from "@/components/sections/about";
 import Experience from "@/components/sections/experience";
 import Skills from "@/components/sections/skills";
 import EducationAwards from "@/components/sections/education-awards";
+import Spotlight from "@/components/sections/spotlight";
 import Contact from "@/components/sections/contact";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
         <Experience />
         <Skills />
         <EducationAwards />
+        <Spotlight />
         <Contact />
       </main>
     </div>
