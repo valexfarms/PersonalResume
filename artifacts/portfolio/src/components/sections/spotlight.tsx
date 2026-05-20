@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import { Quote, Layers, BarChart2 } from "lucide-react";
-import shelfLifeImg from "@assets/image_1779250459446.png";
-import slowMovingImg from "@assets/image_1779250496031.png";
-import poTrackerImg from "@assets/image_1779250584534.png";
+import InventoryHealthMockup from "@/components/mockups/InventoryHealthMockup";
+import SlowMovingMockup from "@/components/mockups/SlowMovingMockup";
+import POTrackerMockup from "@/components/mockups/POTrackerMockup";
 
 export default function Spotlight() {
   return (
@@ -212,24 +212,14 @@ export default function Spotlight() {
                   </div>
 
                   <div className="grid md:grid-cols-2 gap-4">
-                    <div className="border border-border overflow-hidden">
-                      <img
-                        src={shelfLifeImg}
-                        alt="Supply Chain KPIs — Shelf Life dashboard view"
-                        className="w-full object-cover"
-                        data-testid="img-shelf-life-dashboard"
-                      />
+                    <div className="border border-border overflow-hidden" data-testid="img-shelf-life-dashboard">
+                      <InventoryHealthMockup />
                       <div className="bg-muted px-4 py-2 text-xs text-muted-foreground font-medium">
                         Shelf Life & Expiration Risk View
                       </div>
                     </div>
-                    <div className="border border-border overflow-hidden">
-                      <img
-                        src={slowMovingImg}
-                        alt="Supply Chain KPIs — Slow Moving Inventory dashboard view"
-                        className="w-full object-cover"
-                        data-testid="img-slow-moving-dashboard"
-                      />
+                    <div className="border border-border overflow-hidden" data-testid="img-slow-moving-dashboard">
+                      <SlowMovingMockup />
                       <div className="bg-muted px-4 py-2 text-xs text-muted-foreground font-medium">
                         Slow Moving Inventory View
                       </div>
@@ -277,13 +267,10 @@ export default function Spotlight() {
                     </p>
                   </div>
 
-                  <div className="border border-border overflow-hidden">
-                    <img
-                      src={poTrackerImg}
-                      alt="Cross-border purchase order tracker showing order status pipeline"
-                      className="w-full object-cover"
-                      data-testid="img-po-tracker"
-                    />
+                  <div className="border border-border overflow-hidden" data-testid="img-po-tracker">
+                    <div className="overflow-x-auto">
+                      <POTrackerMockup />
+                    </div>
                     <div className="bg-muted px-4 py-2 text-xs text-muted-foreground font-medium">
                       Active Orders View — Status pipeline from PO confirmation through 3PL receipt
                     </div>
