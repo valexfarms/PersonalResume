@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
-import { Quote, Layers, ClipboardList } from "lucide-react";
+import { Quote, Layers } from "lucide-react";
 
 export default function Spotlight() {
   return (
@@ -32,7 +32,7 @@ export default function Spotlight() {
         >
           <Tabs defaultValue="work-sample" className="w-full">
             <TabsList
-              className="w-full mb-10 h-auto p-1 bg-background border border-border rounded-none grid grid-cols-3"
+              className="w-full mb-10 h-auto p-1 bg-background border border-border rounded-none grid grid-cols-2"
               data-testid="tabs-spotlight"
             >
               <TabsTrigger
@@ -50,14 +50,6 @@ export default function Spotlight() {
               >
                 <Quote className="w-4 h-4" />
                 Letter of Recommendation
-              </TabsTrigger>
-              <TabsTrigger
-                value="diligence"
-                className="rounded-none py-3 text-sm font-semibold tracking-wide data-[state=active]:bg-primary data-[state=active]:text-primary-foreground flex items-center gap-2 justify-center"
-                data-testid="tab-diligence"
-              >
-                <ClipboardList className="w-4 h-4" />
-                Operations Diligence
               </TabsTrigger>
             </TabsList>
 
@@ -190,70 +182,6 @@ export default function Spotlight() {
                     <p className="text-sm text-muted-foreground">CEO &amp; Founder, ROPEX Business Solutions</p>
                     <p className="text-sm text-muted-foreground">Former Executive VP of Operations</p>
                   </div>
-                </div>
-              </div>
-            </TabsContent>
-            <TabsContent value="diligence" data-testid="content-diligence">
-              <div className="space-y-10">
-                <div>
-                  <h3 className="text-2xl font-serif text-primary mb-3">
-                    Multi-Site Operations Assessment Framework
-                  </h3>
-                  <p className="text-muted-foreground leading-relaxed max-w-3xl">
-                    A structured due diligence profile Valerie developed when evaluating a complex, multi-service agricultural operations network — demonstrating her instinct to immediately map service lines, scale, seasonality risk, and organizational gaps before forming any operational opinion.
-                  </p>
-                </div>
-
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div className="space-y-6">
-                    <div>
-                      <p className="text-xs font-bold tracking-[0.2em] uppercase text-secondary mb-4">Network Footprint</p>
-                      <div className="bg-primary text-primary-foreground p-5 space-y-3 text-sm">
-                        <div className="flex justify-between border-b border-white/10 pb-3">
-                          <span className="text-white/70">Total Locations</span>
-                          <span className="font-semibold">6 sites</span>
-                        </div>
-                        <div className="flex justify-between border-b border-white/10 pb-3">
-                          <span className="text-white/70">Geographies</span>
-                          <span className="font-semibold">IA, MO, IL</span>
-                        </div>
-                        <div className="flex justify-between border-b border-white/10 pb-3">
-                          <span className="text-white/70">Facility Model</span>
-                          <span className="font-semibold">Owned, Leased & 3PL</span>
-                        </div>
-                        <div className="flex justify-between">
-                          <span className="text-white/70">Workforce</span>
-                          <span className="font-semibold">~175 employees</span>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div>
-                      <p className="text-xs font-bold tracking-[0.2em] uppercase text-secondary mb-4">Key Discovery Questions</p>
-                      <div className="bg-muted border border-border p-5 space-y-3 text-sm text-muted-foreground">
-                        {[
-                          "What does the reporting structure look like? Where do procurement, planning, customer service, and maintenance/reliability ladder up?",
-                          "What does Operational Excellence look like here — lean practitioners, structured management systems?",
-                          "What systems are in use: ERP, MES, WMS?",
-                          "How does seasonality (planting Apr–May, harvest Sept–Nov) drive capacity planning and workforce strategy?",
-                          "With shifts in customer preferences around seed oils, how will changing row crop acreage impact volume?",
-                          "What is the goal: scale, stabilize, or cut costs?",
-                        ].map((q, i) => (
-                          <div key={i} className="flex gap-3 items-start">
-                            <span className="text-secondary font-bold shrink-0">{i + 1}.</span>
-                            <span>{q}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-secondary/10 border border-secondary/30 p-6">
-                  <p className="text-xs font-bold tracking-widest uppercase text-secondary mb-2">What This Demonstrates</p>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Before forming any operational opinion, Valerie maps the full service architecture, quantifies scale, identifies seasonal demand rhythms, and surfaces the organizational and systems questions that most leaders miss until they're already inside. This is what pattern recognition built across a decade of multi-site leadership looks like in practice.
-  </p>
                 </div>
               </div>
             </TabsContent>
