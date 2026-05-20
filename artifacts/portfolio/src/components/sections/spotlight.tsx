@@ -169,7 +169,7 @@ export default function Spotlight() {
                     Valerie was also one of the first female directors within a highly male-dominated operational environment, and she navigated that landscape with confidence, professionalism, and grace. Her presence strengthened the leadership team and helped foster a more inclusive and forward-thinking culture.
                   </p>
                   <p>
-                    Any organization seeking a thoughtful, strategic, and people-centered executive would be fortunate to have her on their leadership team. I give her my highest recommendation as she pursues a Chief Operating Officer role.
+                    Any organization seeking a thoughtful, strategic, and people-centered executive would be fortunate to have her on their leadership team.
                   </p>
                 </div>
 
