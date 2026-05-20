@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "Lt6AuGsqy7hug7N6nVlWc"
+uri = "file://artifacts/portfolio/public/hero-bg.png"
+type = "image"
+title = "Forest green gold abstract background"
