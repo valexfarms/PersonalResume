@@ -205,33 +205,6 @@ export default function Spotlight() {
                 </div>
 
                 <div className="grid md:grid-cols-2 gap-8">
-                  <div className="space-y-4">
-                    <p className="text-xs font-bold tracking-[0.2em] uppercase text-secondary">Service Line Overview</p>
-                    {[
-                      {
-                        title: "Seed Box Management",
-                        desc: "Wash, repair, storage, sales, and fleet management using automated cleaning equipment. Ensuring cleanliness of each vessel inside and out — removing placards, damaged pouches, and stickers prior to processing.",
-                      },
-                      {
-                        title: "Formulation & Packaging",
-                        desc: "Full-range formulation and packaging services for agricultural chemical products across nearly all container sizes — dual-chamber jugs, tip-and-pour bottles, co-packs, drums, and totes. Same-day production reporting with dedicated warehousing and inventory management.",
-                      },
-                      {
-                        title: "Container Management",
-                        desc: "End-to-end container recycling services: waste stream review, paperwork, logistics, warehousing, processing, and reporting.",
-                      },
-                      {
-                        title: "Industrial Cleaning",
-                        desc: "Mobile and location-based services for bulk chemical tanks and storage vessels. Self-contained units requiring only water access, with pre-project planning covering site health & safety, operational scope, waste stream management, and ACL sampling.",
-                      },
-                    ].map((item) => (
-                      <div key={item.title} className="border-l-2 border-secondary pl-5">
-                        <p className="font-semibold text-foreground mb-1">{item.title}</p>
-                        <p className="text-sm text-muted-foreground">{item.desc}</p>
-                      </div>
-                    ))}
-                  </div>
-
                   <div className="space-y-6">
                     <div>
                       <p className="text-xs font-bold tracking-[0.2em] uppercase text-secondary mb-4">Network Footprint</p>
