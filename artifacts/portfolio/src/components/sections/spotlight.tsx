@@ -1,6 +1,9 @@
 import { motion } from "framer-motion";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
-import { Quote, Layers } from "lucide-react";
+import { Quote, Layers, BarChart2 } from "lucide-react";
+import shelfLifeImg from "@assets/image_1779250459446.png";
+import slowMovingImg from "@assets/image_1779250496031.png";
+import poTrackerImg from "@assets/image_1779250584534.png";
 
 export default function Spotlight() {
   return (
@@ -32,7 +35,7 @@ export default function Spotlight() {
         >
           <Tabs defaultValue="work-sample" className="w-full">
             <TabsList
-              className="w-full mb-10 h-auto p-1 bg-background border border-border rounded-none grid grid-cols-2"
+              className="w-full mb-10 h-auto p-1 bg-background border border-border rounded-none grid grid-cols-3"
               data-testid="tabs-spotlight"
             >
               <TabsTrigger
@@ -50,6 +53,14 @@ export default function Spotlight() {
               >
                 <Quote className="w-4 h-4" />
                 Letter of Recommendation
+              </TabsTrigger>
+              <TabsTrigger
+                value="analytics"
+                className="rounded-none py-3 text-sm font-semibold tracking-wide data-[state=active]:bg-primary data-[state=active]:text-primary-foreground flex items-center gap-2 justify-center"
+                data-testid="tab-analytics"
+              >
+                <BarChart2 className="w-4 h-4" />
+                Analytics & Tools
               </TabsTrigger>
             </TabsList>
 
@@ -183,6 +194,145 @@ export default function Spotlight() {
                     <p className="text-sm text-muted-foreground">Former Executive VP of Operations</p>
                   </div>
                 </div>
+              </div>
+            </TabsContent>
+            <TabsContent value="analytics" data-testid="content-analytics">
+              <div className="space-y-16">
+
+                {/* Work Sample 1: Inventory Health Dashboard */}
+                <div className="space-y-6">
+                  <div>
+                    <span className="text-xs font-bold tracking-[0.2em] uppercase text-secondary mb-2 block">Work Sample 01</span>
+                    <h3 className="text-2xl font-serif text-primary mb-3">
+                      ERP-Integrated Inventory Health Dashboard
+                    </h3>
+                    <p className="text-muted-foreground leading-relaxed max-w-3xl">
+                      Partnered with a global enterprise technology team to design and deploy a supply chain analytics dashboard connected directly to the organization's ERP data lake — refreshed nightly to provide real-time inventory health visibility across the network. The tool surfaced shelf life risk, slow-moving stock, and expiration exposure before they became write-offs.
+                    </p>
+                  </div>
+
+                  <div className="grid md:grid-cols-2 gap-4">
+                    <div className="border border-border overflow-hidden">
+                      <img
+                        src={shelfLifeImg}
+                        alt="Supply Chain KPIs — Shelf Life dashboard view"
+                        className="w-full object-cover"
+                        data-testid="img-shelf-life-dashboard"
+                      />
+                      <div className="bg-muted px-4 py-2 text-xs text-muted-foreground font-medium">
+                        Shelf Life & Expiration Risk View
+                      </div>
+                    </div>
+                    <div className="border border-border overflow-hidden">
+                      <img
+                        src={slowMovingImg}
+                        alt="Supply Chain KPIs — Slow Moving Inventory dashboard view"
+                        className="w-full object-cover"
+                        data-testid="img-slow-moving-dashboard"
+                      />
+                      <div className="bg-muted px-4 py-2 text-xs text-muted-foreground font-medium">
+                        Slow Moving Inventory View
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="grid md:grid-cols-3 gap-4">
+                    {[
+                      {
+                        label: "Time Saved",
+                        value: "2 Days",
+                        desc: "Reduced monthly physical inventory count cycle by two full days through automated nightly data refresh.",
+                      },
+                      {
+                        label: "Financial Impact",
+                        value: "Six Figures",
+                        desc: "Prevented hundreds of thousands in expired material write-offs by surfacing shelf life risk weeks in advance.",
+                      },
+                      {
+                        label: "Visibility Gained",
+                        value: "Enterprise-Wide",
+                        desc: "Replaced manual reporting with live dashboards sliceable by facility, product hierarchy, item type, and expiration window.",
+                      },
+                    ].map((item) => (
+                      <div key={item.label} className="bg-background border border-border p-5">
+                        <p className="text-xs font-bold tracking-widest uppercase text-secondary mb-1">{item.label}</p>
+                        <p className="text-2xl font-serif text-primary mb-2">{item.value}</p>
+                        <p className="text-sm text-muted-foreground">{item.desc}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="border-t border-border" />
+
+                {/* Work Sample 2: Cross-Border PO Tracker */}
+                <div className="space-y-6">
+                  <div>
+                    <span className="text-xs font-bold tracking-[0.2em] uppercase text-secondary mb-2 block">Work Sample 02</span>
+                    <h3 className="text-2xl font-serif text-primary mb-3">
+                      Cross-Border Purchase Order Tracker
+                    </h3>
+                    <p className="text-muted-foreground leading-relaxed max-w-3xl">
+                      Built a custom tracking tool to bridge visibility gaps across two separate ERP systems managing international purchase orders. The tool gave the operations team a single source of truth for every order's journey — from country of origin through production, ocean freight, and final delivery to a domestic 3PL — eliminating the manual status chasing that previously cost the team hours each week.
+                    </p>
+                  </div>
+
+                  <div className="border border-border overflow-hidden">
+                    <img
+                      src={poTrackerImg}
+                      alt="Cross-border purchase order tracker showing order status pipeline"
+                      className="w-full object-cover"
+                      data-testid="img-po-tracker"
+                    />
+                    <div className="bg-muted px-4 py-2 text-xs text-muted-foreground font-medium">
+                      Active Orders View — Status pipeline from PO confirmation through 3PL receipt
+                    </div>
+                  </div>
+
+                  <div className="grid md:grid-cols-2 gap-6">
+                    <div className="space-y-3">
+                      <p className="text-xs font-bold tracking-[0.2em] uppercase text-secondary">Order Status Pipeline</p>
+                      {[
+                        "PO Confirmed",
+                        "Released for Shipment",
+                        "In Production at Toller",
+                        "Vessel Sailed",
+                        "On Rail / Container Loaded",
+                        "Landed — Domestic 3PL Receipt",
+                      ].map((stage, i) => (
+                        <div key={i} className="flex items-center gap-3">
+                          <div className="w-6 h-6 rounded-full bg-primary text-primary-foreground text-xs flex items-center justify-center font-bold shrink-0">
+                            {i + 1}
+                          </div>
+                          <span className="text-sm text-foreground">{stage}</span>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="space-y-4">
+                      <p className="text-xs font-bold tracking-[0.2em] uppercase text-secondary">What It Solved</p>
+                      {[
+                        {
+                          title: "Dual-ERP Blind Spot",
+                          desc: "Orders existed in two separate systems with no shared status field — this tool unified them into one view.",
+                        },
+                        {
+                          title: "Manual Status Chasing",
+                          desc: "Replaced weekly email chains and spreadsheet updates with a live, team-maintained tracker anyone could reference.",
+                        },
+                        {
+                          title: "Cargo & Transit Clarity",
+                          desc: "For the first time, teams could see exactly when a vessel sailed and when to expect landing — enabling proactive 3PL coordination.",
+                        },
+                      ].map((item) => (
+                        <div key={item.title} className="border-l-2 border-secondary pl-4">
+                          <p className="font-semibold text-foreground text-sm mb-1">{item.title}</p>
+                          <p className="text-sm text-muted-foreground">{item.desc}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+
               </div>
             </TabsContent>
           </Tabs>
