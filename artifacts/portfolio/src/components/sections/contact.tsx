@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, Linkedin } from "lucide-react";
+import { Mail, MapPin, Linkedin } from "lucide-react";
 
 export default function Contact() {
   return (
@@ -22,7 +22,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="grid md:grid-cols-3 gap-8 mb-16"
+          className="grid md:grid-cols-2 gap-8 mb-16 max-w-2xl mx-auto"
         >
           <a 
             href="mailto:vnbayes@gmail.com"
@@ -32,16 +32,6 @@ export default function Contact() {
             <Mail className="w-8 h-8 text-secondary mb-4 group-hover:scale-110 transition-transform" />
             <span className="font-medium text-white">Email</span>
             <span className="text-sm text-white/70 mt-1">vnbayes@gmail.com</span>
-          </a>
-
-          <a 
-            href="tel:+13143691794"
-            className="flex flex-col items-center p-8 bg-white/5 hover:bg-white/10 transition-colors border border-white/10 group"
-            data-testid="link-phone"
-          >
-            <Phone className="w-8 h-8 text-secondary mb-4 group-hover:scale-110 transition-transform" />
-            <span className="font-medium text-white">Phone</span>
-            <span className="text-sm text-white/70 mt-1">(314) 369-1794</span>
           </a>
 
           <div className="flex flex-col items-center p-8 bg-white/5 border border-white/10">
