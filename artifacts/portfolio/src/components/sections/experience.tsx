@@ -23,23 +23,24 @@ const experienceData: Job[] = [
         title: "Director of Contract Manufacturing & Warehousing | Animal Nutrition",
         location: "Remote + Travel",
         achievements: [
-          "Serve as strategic bridge and operations contact between sales, technical services, and manufacturing to ensure successful toller campaigns with third party suppliers.",
-          "Lead operational performance across 15 contract manufacturing sites and 10 third-party logistics (3PL) warehouses, managing safety, quality, service and cost outcomes.",
-          "Oversaw contract negotiations, NDAs, and regulatory alignment across external manufacturing partners.",
-          "Developed novel ERP-integrated analytics dashboards to monitor inventory risk, utilization, supplier performance, and cost replacing manual reporting and improving executive visibility.",
-          "Lead make-vs-buy analyses to optimize sourcing strategies, capacity utilization, and risk mitigation.",
-          "Serve as core leader on enterprise warehouse optimization and network strategy initiatives, supporting cost reduction and service improvement goals."
+          "Make the build-vs-buy calls on sourcing and capacity — real budget, real consequences — and can defend the reasoning behind each one.",
+          "Replaced manual reporting with ERP-integrated dashboards that track utilization, supplier performance, inventory risk, and cost, so leadership can see where to place bets.",
+          "Run safety, quality, service, and cost across 15 contract manufacturing sites and 10 third-party warehouses.",
+          "Decide where to unify, separate, or reposition capacity across the network, based on real usage and demand.",
+          "Turn sales and commercial needs into production priorities across the portfolio — the link between sales, technical services, and manufacturing.",
+          "Own contracts, NDAs, and regulatory alignment with external partners.",
         ]
       },
       {
         title: "Territory Operations Manager | Animal Nutrition",
         location: "Remote + Travel",
         achievements: [
-          "Led strategic operations and supply execution across 10 manufacturing sites in the U.S., Canada, and Caribbean.",
-          "Oversaw operational planning, budgeting, asset utilization, and performance metrics (OEE, quality, safety).",
-          "Drove asset reliability and productivity improvements resulting in improved OEE from 64% to 72% across 10 premix sites.",
-          "Developed and mentored site leadership teams, driving accountability and continuous improvement.",
-          "Invented, expanded, and executed cross-functional PE Celebration Day — highlighting Performance Excellence best practices, maintained for 3 years."
+          "Ran operations and supply across 10 sites (U.S., Canada, Caribbean), managing ~$25M in manufacturing budgets.",
+          "Raised OEE from 64% to 72% and on-time-in-full delivery by 11% through reliability and productivity work.",
+          "Cut OSHA recordables 50% — zero lost-workday incidents and zero serious quality incidents across the network.",
+          "Ran ideation sessions that surfaced $1M+ in cost-savings opportunities.",
+          "Led a global retool of nutrition master data, building one disciplined process that sped up decisions across the org.",
+          "Built a cross-functional best-practice Shark Tank–style program ('PE Celebration Day') from nothing; it ran 3 years.",
         ]
       }
     ]
@@ -53,19 +54,19 @@ const experienceData: Job[] = [
         title: "Multi-Crop Toller Manager | Supply Chain Management",
         location: "St. Louis, MO",
         achievements: [
-          "Managed enterprise sourcing and contracts for 11 third-party manufacturers across 34 sites, supporting delivery of parent and commercial seed for USA, Argentina, and Uruguay.",
-          "Led supplier negotiations, service fee schedules, invoice validation, and performance management in partnership with procurement and finance.",
-          "Collaborated with analytics teams to leverage ERP (SAP) data for sourcing decisions, generating $1.3M+ in cost savings through the Virtual Factory simulation.",
-          "Designed SOPs, supplier onboarding, and compliance processes to improve quality and operational efficiency."
+          "Saved $1.3M by building a factory digital twin to model volume and SKU scenarios, then using it to cut 2 underperforming tollers and reallocate their SKUs — internalized or moved to the remaining network.",
+          "Managed sourcing and contracts for 11 third-party manufacturers across 34 sites, supplying parent and commercial seed for the U.S., Argentina, and Uruguay.",
+          "Built supplier onboarding, SOPs, and compliance from scratch.",
+          "Ran supplier negotiations, fee schedules, invoice validation, and performance reviews with procurement and finance.",
         ]
       },
       {
         title: "Global Process Lead | Seed Production Innovation (SPI)",
         location: "St. Louis, MO",
         achievements: [
-          "Served on extended leadership team driving global operational strategy across 16 countries.",
-          "Led global communications, branding, and stakeholder engagement for Bayer's Seed Production Innovation organization across 16 countries and 250+ employees.",
-          "Built KPI dashboards and stage-gated operations review processes used in executive forums which launched new innovations for the field, plant, and lab."
+          "Set global operational strategy across 16 countries and 250+ employees as part of the extended leadership team.",
+          "Ran global communications and stakeholder engagement for the organization.",
+          "Built KPI dashboards and stage-gated operations review processes used in executive forums to launch new innovations.",
         ]
       }
     ]
@@ -79,9 +80,9 @@ const experienceData: Job[] = [
         title: "Education Engagement Lead | Consumer Outreach",
         location: "St. Louis, MO",
         achievements: [
-          "Designed and led Monsanto's national science and agriculture engagement platform to strengthen brand trust, customer education, and Freedom-to-Operate (FTO) by building a network of 50+ universities and national partners, expanding influence across thousands of educators, students, and industry stakeholders.",
-          "Developed educational campaigns, scientific messaging, training tools, and outreach materials that translated complex agricultural science into customer-relevant value — including creation of a novel GMO seed kit delivered to over 10,000 people nationwide.",
-          "Delivered keynotes, workshops, and national programs that positioned Monsanto as a leader in agricultural innovation and sustainability."
+          "Built Monsanto's national science and agriculture engagement platform from nothing — a network of 50+ universities and partners that strengthened brand trust and Freedom-to-Operate.",
+          "Created a GMO seed kit that reached 10,000+ people nationwide, turning complex science into something customers could use.",
+          "Delivered keynotes, workshops, and national programs on innovation and sustainability.",
         ]
       }
     ]
@@ -129,7 +130,6 @@ export default function Experience() {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="mb-16 relative border-l-2 border-primary/20 pl-8 md:pl-12 pb-4"
             >
-              {/* Timeline dot */}
               <div className="absolute top-0 -left-[9px] w-4 h-4 rounded-full bg-secondary border-4 border-background"></div>
               
               <div className="mb-6">
