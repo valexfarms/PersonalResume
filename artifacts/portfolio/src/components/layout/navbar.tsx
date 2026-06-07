@@ -12,7 +12,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const observers: IntersectionObserver[] = [];
-    const sections = ["hero", "about", "ai-tools", "experience", "skills", "education", "spotlight", "contact"];
+    const sections = ["hero", "about", "experience", "skills", "education", "spotlight", "contact"];
     
     sections.forEach((section) => {
       const element = document.getElementById(section);
@@ -37,7 +37,6 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "About", href: "#about" },
-    { name: "AI Tools", href: "#ai-tools" },
     { name: "Experience", href: "#experience" },
     { name: "Skills", href: "#skills" },
     { name: "Education", href: "#education" },

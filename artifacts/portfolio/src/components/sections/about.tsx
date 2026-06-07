@@ -26,10 +26,10 @@ export default function About() {
               className="text-lg md:text-xl xl:text-2xl leading-relaxed text-primary-foreground/90 font-light"
             >
               <p>
-                Operations and product leader with 10+ years running complex, multi-site supply chains — and a self-taught builder who goes from idea to live product using AI.
+                Effective people leader with 10+ years' experience producing seed and animal-health products across North America. Proven record developing operational systems in fast paced environments for science-driven businesses. 
               </p>
               <p className="mt-6">
-                Expertise in make-vs-buy decisions, ERP-integrated analytics, cross-functional leadership, and translating operational complexity into systems that scale. Equally comfortable owning a $25M manufacturing budget or shipping a working prototype solo.
+                Expertise in project management, communications, and building relationships at all levels of an organization.
               </p>
             </motion.div>
           </div>

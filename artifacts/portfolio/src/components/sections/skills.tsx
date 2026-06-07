@@ -1,25 +1,12 @@
 import { motion } from "framer-motion";
 
-const competencies = [
-  "AI-Assisted Prototyping & Vibe Coding",
-  "Simulation & Digital-Twin Modeling",
-  "Two-Sided Marketplace Design",
-  "Rapid Prototyping — Idea to Live Product",
-  "E-Commerce (Shopify) & Print-on-Demand",
-  "Product Direction & Portfolio Strategy",
-  "Build vs. Buy / Make vs. Buy",
-  "Data-Driven Decisions",
-  "ERP & Analytics (SAP, Oracle, Sage 300, M3)",
-  "0→1 / Early-Stage Builds",
-  "Multi-Product Portfolio",
-  "Prioritization & Trade-offs",
-  "Cross-Functional Leadership",
-  "Executive & Stakeholder Partnership",
-  "End-User Advocacy",
-  "Requirements Definition",
-  "Process / SOP Design",
-  "Cost & Budget Ownership",
-  "Vendor & Contract Negotiation",
+const skills = [
+  "Multi-Site Operations Leadership",
+  "Team Leadership & Talent Development",
+  "Continuous Improvement",
+  "ERP & Data Analytics",
+  "Safety, Quality, Labor, and Cost Accountability",
+  "Scientific & Technical Communications",
 ];
 
 const gallupStrengths = [
@@ -34,17 +21,6 @@ export default function Skills() {
   return (
     <section id="skills" className="py-24 bg-[#152D1F] text-primary-foreground border-t border-white/5">
       <div className="container mx-auto px-6 md:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mb-12"
-        >
-          <h2 className="text-3xl md:text-4xl font-serif text-white mb-4">Core Competencies</h2>
-          <div className="w-16 h-1 bg-secondary" />
-        </motion.div>
-
         <div className="grid md:grid-cols-2 gap-16 lg:gap-24">
           
           <motion.div
@@ -53,16 +29,17 @@ export default function Skills() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="flex flex-wrap gap-2">
-              {competencies.map((skill, index) => (
-                <span
-                  key={index}
-                  className="px-3 py-1.5 bg-white/5 border border-white/10 text-white/80 text-sm font-medium"
-                >
+            <h2 className="text-3xl md:text-4xl font-serif mb-8 text-white">Key Expertise</h2>
+            <ul className="space-y-6">
+              {skills.map((skill, index) => (
+                <li key={index} className="flex items-start gap-4 text-lg text-white/80">
+                  <div className="w-6 h-6 rounded-full bg-secondary/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <div className="w-2 h-2 bg-secondary rounded-full" />
+                  </div>
                   {skill}
-                </span>
+                </li>
               ))}
-            </div>
+            </ul>
           </motion.div>
 
           <motion.div
