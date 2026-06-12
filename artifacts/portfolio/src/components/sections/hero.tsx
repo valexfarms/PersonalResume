@@ -47,7 +47,7 @@ export default function Hero() {
             className="flex flex-wrap gap-4"
           >
             <a 
-              href="https://www.linkedin.com/in/valerie-bayes"
+              href="https://www.linkedin.com/in/valeriebayes/"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 bg-primary text-primary-foreground font-medium rounded-none hover:bg-primary/90 transition-colors inline-flex items-center gap-2"
